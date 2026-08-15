@@ -22,3 +22,9 @@ Google NotebookLM への情報収集を劇的に効率化する Chrome 拡張機
 
 ## 📖 仕様の詳細
 詳細は [docs/spec.md](docs/spec.md) を参照してください。
+
+## 🌐 GitHub Pages 公開手順
+1. GitHub のリポジトリ設定で **Settings → Pages** を開く。
+2. **Build and deployment** の **Source** で **Deploy from a branch** を選ぶ。
+3. Branch を `main`、Folder を `/docs` に設定して保存する。
+4. 数分後に公開 URL が発行されるので、`docs/index.md` をトップページとして閲覧できる。
